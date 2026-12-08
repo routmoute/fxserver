@@ -1,6 +1,6 @@
 FROM alpine AS dwnld
 RUN apk update --no-cache && apk add --no-cache ca-certificates curl
-RUN curl https://cfx-downloads.akamaized.net/prod/01a251a2-373c-7d07-8db6-233630db2c91/fx.tar.xz | tar xJ -C /srv/.
+RUN curl https://cfx-downloads.akamaized.net/prod/01a25533-c84d-7aff-9ebe-a9cb9f1d08a6/fx.tar.xz | tar xJ -C /srv/.
 
 FROM scratch
 COPY --from=dwnld /srv/alpine/. /.
